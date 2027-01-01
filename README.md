@@ -6,7 +6,7 @@ Lise öğrencileri (9–12. sınıf) ve YKS/Mezun adayları için geliştirilmi�
 
 En güncel sürüm dosyalarına (Windows `.exe`, macOS Universal `.dmg`, Android `.apk` ve SHA-256 doğrulama kodları) buradan ulaşabilirsiniz:
 
-👉 **[v0.1.2-beta Sürüm Sayfası ve İndirme Bağlantıları](https://github.com/ogrencitakip-destek/ogrenci-takip-paneli/releases/tag/v0.1.2-beta)**
+👉 **[v0.1.3-beta Sürüm Sayfası ve İndirme Bağlantıları](https://github.com/ogrencitakip-destek/ogrenci-takip-paneli/releases/tag/v0.1.3-beta)**
 
 ## ✨ Öne Çıkanlar
 
