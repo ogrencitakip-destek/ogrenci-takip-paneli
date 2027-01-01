@@ -1,5 +1,5 @@
-const CACHE_NAME = 'ogrenci-takip-pwa-v4-b275a13d';
-const PRECACHE_ASSETS = ["./assets/ExamsAndGrades-ChqL-C61.js","./assets/MockExams-C8pSh3Ha.js","./assets/QuestionAnalysis-BBEtR9pd.js","./assets/TopicMatrix-Bdo_FgNe.js","./assets/WeeklyReport-BmhLM2B3.js","./assets/WrongQuestionBox-rCE7qc9D.js","./assets/award-BtkdHmTT.js","./assets/bridge-acXrgKq4.js","./assets/index-DQHvEjVL.js","./assets/main-3A3WmFc2.js","./assets/main-DYx1Ue7m.css","./assets/package-4jpwCXov.js","./assets/trending-down-QRwbGm6C.js"];
+const CACHE_NAME = 'ogrenci-takip-pwa-v4-7274b673';
+const PRECACHE_ASSETS = ["./assets/ExamsAndGrades-BMvnN3V-.js","./assets/MockExams-B1txFQ5h.js","./assets/QuestionAnalysis-p1jCBZqJ.js","./assets/TopicMatrix-CKmjqpOU.js","./assets/WeeklyReport-VmPZJmIc.js","./assets/WrongQuestionBox-B1M8HcU5.js","./assets/award-vuttRuWd.js","./assets/bridge-CxXnNjoj.js","./assets/index-BRfOFENc.js","./assets/main-Cn1Dgast.js","./assets/main-DYx1Ue7m.css","./assets/package-EwIv45PH.js","./assets/trending-down-CNK-whK9.js"];
 const APP_SHELL = [
   './',
   './index.html',
